@@ -3,12 +3,30 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#fcf7ef" />
+    <meta name="theme-color" content="#181713" />
     <title>Spatula — Good food, from real kitchens</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <style>
+      :root { color-scheme: dark; --ink: #f4eee4; --muted: #ada59a; --cream: #181713; --card: #24221d; --line: #3b372f; --tomato: #e27753; }
+      .topbar { background: rgba(24, 23, 19, .92); }
+      .avatar { background: #bd6246; color: #fff; }
+      .post-button, .mobile-post { color: #201710; box-shadow: 0 3px 0 #9f432e; }
+      .taste-pill { background: #302d26; color: #d5cec2; }
+      .filter-button { color: var(--ink); }
+      .time-tag { background: #171510dc; }
+      .save-button { background: #24211fe8; color: var(--ink); }
+      .cook-line strong { color: #e5ddd1; }
+      .rating { color: #d8dfac; }
+      .description { color: #c4bcb0; }
+      .pick-card { background: #30291e; border-color: #594831; }
+      .pick-footer { border-color: #594831; }
+      .queue-item { border-color: var(--line); }
+      .queue-item button { color: var(--muted); }
+      @media (max-width: 760px) { .mobile-nav { background: #181713f2; } .mobile-nav a { color: var(--muted); } .mobile-nav a.active { color: var(--tomato); } }
+    </style>
   </head>
   <body>
     <header class="topbar">

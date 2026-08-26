@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#181713" />
+    <title>Spatula — Good food, from real kitchens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      :root { color-scheme: dark; --ink: #f4eee4; --muted: #ada59a; --cream: #181713; --card: #24221d; --line: #3b372f; --tomato: #e27753; }
+      .topbar { background: rgba(24, 23, 19, .92); }
+      .avatar { background: #bd6246; color: #fff; }
+      .post-button, .mobile-post { color: #201710; box-shadow: 0 3px 0 #9f432e; }
+      .taste-pill { background: #302d26; color: #d5cec2; }
+      .filter-button { color: var(--ink); }
+      .time-tag { background: #171510dc; }
+      .save-button { background: #24211fe8; color: var(--ink); }
+      .cook-line strong { color: #e5ddd1; }
+      .rating { color: #d8dfac; }
+      .description { color: #c4bcb0; }
+      .pick-card { background: #30291e; border-color: #594831; }
+      .pick-footer { border-color: #594831; }
+      .queue-item { border-color: var(--line); }
+      .queue-item button { color: var(--muted); }
+      @media (max-width: 760px) { .mobile-nav { background: #181713f2; } .mobile-nav a { color: var(--muted); } .mobile-nav a.active { color: var(--tomato); } }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Spatula home"><span class="brand-mark">✦</span>spatula</a>
+      <nav aria-label="Main navigation">
+        <a class="active" href="#feed">Home</a>
+        <a href="#cookbook">Cookbook</a>
+        <a href="#friends">Friends</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search" aria-label="Search">⌕</button>
+        <button class="avatar" aria-label="Open profile">M</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="welcome" aria-labelledby="welcome-title">
+        <div>
+          <p class="eyebrow">TUESDAY, OCTOBER 15</p>
+          <h1 id="welcome-title">What’s cooking,<br /><em>Marin?</em></h1>
+        </div>
+        <button class="post-button"><span>+</span> Share a dish</button>
+      </section>
+
+      <section class="taste-strip" aria-label="Taste profile">
+        <span class="taste-label">YOUR TASTE</span>
+        <span class="taste-pill">Big flavor</span>
+        <span class="taste-pill">Weeknight wins</span>
+        <span class="taste-pill">A little spicy</span>
+        <a href="#profile" class="edit-taste">Edit profile <span>→</span></a>
+      </section>
+
+      <div class="page-grid" id="feed">
+        <section class="feed" aria-label="Your feed">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">FROM YOUR KITCHEN CREW</p>
+              <h2>Fresh from the stove</h2>
+            </div>
+            <button class="filter-button">Following <span>⌄</span></button>
+          </div>
+
+          <article class="dish-card featured">
+            <div class="dish-image image-pasta"><span class="time-tag">Made tonight</span><button class="save-button" aria-label="Save dish">♡</button></div>
+            <div class="dish-content">
+              <div class="cook-line"><span class="mini-avatar olive">J</span><span><strong>Jess Callahan</strong> cooked</span><span class="dot">·</span><span>42m ago</span></div>
+              <div class="dish-title-row"><h3>Caramelized lemon pasta</h3><span class="rating">9.4 <small>★</small></span></div>
+              <p class="description">Salty, glossy, lemony—in that order. I used spaghetti and added a fistful of arugula right at the end.</p>
+              <div class="dish-footer"><span>Ottolenghi’s <em>Simple</em></span><button class="comment-button">◌&nbsp; 12</button></div>
+            </div>
+          </article>
+
+          <article class="dish-card compact">
+            <div class="dish-image image-curry"><button class="save-button" aria-label="Save dish">♡</button></div>
+            <div class="dish-content">
+              <div class="cook-line"><span class="mini-avatar rust">A</span><span><strong>Adrian Lin</strong> cooked</span><span class="dot">·</span><span>3h ago</span></div>
+              <div class="dish-title-row"><h3>Coconut chickpea curry</h3><span class="rating">8.8 <small>★</small></span></div>
+              <p class="description">A pantry miracle. Doubled the ginger, no regrets.</p>
+              <div class="dish-footer"><span>Bon Appétit</span><button class="comment-button">◌&nbsp; 8</button></div>
+            </div>
+          </article>
+
+          <article class="dish-card compact">
+            <div class="dish-image image-toast"><button class="save-button" aria-label="Save dish">♡</button></div>
+            <div class="dish-content">
+              <div class="cook-line"><span class="mini-avatar blue">R</span><span><strong>Rosa Park</strong> cooked</span><span class="dot">·</span><span>Yesterday</span></div>
+              <div class="dish-title-row"><h3>Tomato confit toast</h3><span class="rating">9.1 <small>★</small></span></div>
+              <p class="description">The kind of lunch that makes working from home feel like a treat.</p>
+              <div class="dish-footer"><span>Her own thing</span><button class="comment-button">◌&nbsp; 21</button></div>
+            </div>
+          </article>
+        </section>
+
+        <aside class="sidebar">
+          <section class="side-card pick-card">
+            <p class="eyebrow">THE COMMUNITY PICK</p>
+            <h2>Everybody’s making this</h2>
+            <div class="pick-image image-cookies"></div>
+            <h3>Brown butter tahini cookies</h3>
+            <p>Cooked by 186 people this week</p>
+            <div class="pick-footer"><span class="rating">9.2 <small>★</small></span><a href="#recipe">See the recipe <span>→</span></a></div>
+          </section>
+
+          <section class="side-card queue-card" id="cookbook">
+            <div class="side-title"><div><p class="eyebrow">YOUR COOKING QUEUE</p><h2>Up next</h2></div><a href="#all">See all</a></div>
+            <div class="queue-item"><div class="queue-image image-soup"></div><div><h3>Silky cauliflower soup</h3><p>Saved from Samin Nosrat</p></div><button aria-label="More options">•••</button></div>
+            <div class="queue-item"><div class="queue-image image-salad"></div><div><h3>Green goddess crunch</h3><p>Saved from Jules</p></div><button aria-label="More options">•••</button></div>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation"><a class="active" href="#feed">⌂<span>Home</span></a><a href="#cookbook">▤<span>Cookbook</span></a><button class="mobile-post" aria-label="Share a dish">+</button><a href="#friends">♧<span>Friends</span></a><a href="#profile">◉<span>Profile</span></a></nav>
+  </body>
+</html>
